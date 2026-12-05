@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 
+require 'fluent/parser'
+
 module Fluent
   class TextParser
-    
+
     class Fw1LoggrabberParser < Parser
-      
+
       # Register this parser as a parser plugin
       Plugin.register_parser('fw1_loggrabber', self)
 
